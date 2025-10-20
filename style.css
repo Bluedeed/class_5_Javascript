@@ -1,0 +1,75 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #A8E6CF;
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container {
+  background-color: #BFC9CA;
+  box-shadow: 0px 2px 10px rgba(255, 255, 255, 0.2);
+  padding: 20px;
+  width: 350px;
+  max-width: 100%;
+  border-radius: 8px;
+}
+.container header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+.container .result-container {
+  background-color: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  padding: 12px 10px;
+  height: 50px;
+  margin-bottom: 20px;
+  position: relative;
+}
+.container .result-container .btn {
+  border: none;
+  background-color: #A8DADC;
+  color: #fff;
+  font-size: 20px;
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: background 0.3s;
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  width: 40px;
+  height: 40px;
+}
+.container .result-container .btn:hover {
+  background-color: rgb(204.368852459, 233.4672131148, 234.631147541);
+}
+.container .btn {
+  border: none;
+  background-color: #A8DADC;
+  color: #fff;
+  font-size: 16px;
+  padding: 8px 12px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.container .btn:hover {
+  background-color: rgb(204.368852459, 233.4672131148, 234.631147541);
+}
+.container .btn.btn-large {
+  width: 100%;
+  margin-top: 10px;
+  padding: 12px;
+  font-size: 18px;
+}
+.container .settings .setting {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 15px 0;
+}/*# sourceMappingURL=style.css.map */
